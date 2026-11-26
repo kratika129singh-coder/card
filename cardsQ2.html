@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ten Horizontal Cards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #222;
+    }
+
+    /* Horizontal Container */
+    .card-container {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+      overflow-x: auto; /* Enables horizontal scrolling so all 10 stay in one row */
+      padding: 10px 5px 25px 5px;
+      
+      /* NOTE: If you want the cards to wrap onto new lines instead of 
+         scrolling horizontally, remove 'overflow-x: auto' and uncomment below: */
+      /* flex-wrap: wrap; */
+      /* justify-content: center; */
+    }
+
+    /* Individual Card Styling */
+    .card {
+      flex: 0 0 260px; /* Prevents shrinking; keeps each card at 260px wide */
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Top Image */
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Card Text Content */
+    .card-content {
+      padding: 16px;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+    }
+
+    .card-description {
+      font-size: 0.9rem;
+      color: #555555;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Featured Destinations</h1>
+
+  <div class="card-container">
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="https://picsum.photos/seed/card1/400/250" alt="Card 1">
+      <div class="card-content">
+        <h3 class="card-title">1. Mountain Retreat</h3>
+        <p class="card-description">Experience peaceful mornings surrounded by misty peaks and pine forests.</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="https://picsum.photos/seed/card2/400/250" alt="Card 2">
+      <div class="card-content">
+        <h3 class="card-title">2. Coastal Breeze</h3>
+        <p class="card-description">Golden sands and crystal-clear waters ideal for a relaxing weekend.</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="https://picsum.photos/seed/card3/400/250" alt="Card 3">
+      <div class="card-content">
+        <h3 class="card-title">3. Urban Lights</h3>
+        <p class="card-description">Explore vibrant city streets filled with modern architecture and cafés.</p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <img src="https://picsum.photos/seed/card4/400/250" alt="Card 4">
+      <div class="card-content">
+        <h3 class="card-title">4. Desert Dunes</h3>
+        <p class="card-description">Witness breathtaking sunsets across endless waves of golden sand.</p>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+      <img src="https://picsum.photos/seed/card5/400/250" alt="Card 5">
+      <div class="card-content">
+        <h3 class="card-title">5
